@@ -201,6 +201,10 @@ panel is broken right now. Sign in from PowerShell instead: see **Before Week 1*
 
 Still stuck? Bring the exact error text to class or office hours. "It doesn't work" is not an error message.
 
+## AI disclosure
+
+AI-Assisted Materials Disclosure: This project was developed by Tim Lindsey with AI assistance (Claude). All pedagogical decisions, course structure, and curricular framing are the instructor's own. AI was used to accelerate code and document drafting, formatting, and structural organization. Consistent with the Epistemic Stewardship Framework.
+
 ## License
 
 The code in this project is MIT licensed. See [LICENSE](LICENSE).
