@@ -39,6 +39,8 @@ In GitHub Desktop: **File → Clone Repository**, pick your fork, choose a local
 
 Avoid folders synced by OneDrive, Dropbox, or Google Drive. They fight with Unity and cause file-lock errors.
 
+**Windows:** keep the project in a short path such as `C:\Peggle`, not deep inside `Downloads` or `Documents`. Unity's package cache has very long file paths, and Windows refuses paths over 260 characters. This matters most if you download the ZIP: extracting it inside Downloads nests the folder twice.
+
 Or from a terminal:
 
 ```bash
@@ -74,7 +76,7 @@ To sign in to your AI tutor, follow **Before Week 1** in [STUDENT_GUIDE.md](STUD
 
 ### 5. Open the game scene
 
-In the **Project** window, go to `Assets/Scenes/` and double-click **`Peggle_Prototype_01.unity`**.
+On a fresh project, Unity opens it for you. If you still see an empty **Untitled** scene, go to `Assets/Scenes/` in the **Project** window and double-click **`Peggle_Prototype_01.unity`**.
 
 If you see an empty scene with just a camera and a light, you opened `SampleScene` by mistake. Open the right one.
 
@@ -140,6 +142,8 @@ Each file has one job. You should be able to guess what's inside before you open
 ---
 
 ## When Something Breaks
+
+**DirectoryNotFoundException for a file under `Library\PackageCache` (Windows)** — The project path is too long. Close Unity, move the project folder to a short path such as `C:\Peggle`, and reopen it from Unity Hub.
 
 **Missing or placeholder sprites** — Git LFS wasn't installed before cloning. Run `git lfs pull`.
 
