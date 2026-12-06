@@ -76,7 +76,7 @@ To sign in to your AI tutor, follow **Before Week 1** in [STUDENT_GUIDE.md](STUD
 
 ### 5. Open the game scene
 
-In the **Project** window, go to `Assets/Scenes/` and double-click **`Peggle_Prototype_01.unity`**.
+On a fresh project, Unity opens it for you. If you still see an empty **Untitled** scene, go to `Assets/Scenes/` in the **Project** window and double-click **`Peggle_Prototype_01.unity`**.
 
 If you see an empty scene with just a camera and a light, you opened `SampleScene` by mistake. Open the right one.
 
